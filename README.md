@@ -1,11 +1,14 @@
-# 👋Hey There!
+# 👋 hey there!
 
-My name is Ian, I'm a Computer Science student at Toronto Metropolitan University (formerly Ryerson)! 💻
+i'm ian, a computer science student at toronto metropolitan university focused on firmware and embedded systems.
 
-- 🔭 I’m currently working on building custom firmware for keyboards!
-- 👯 I’m looking to collaborate on hackathons.
-- 👀 I'm on the look out for summer 2027 internships!
+- 🔧 building custom keyboard firmware from scratch
+- ⚙️ writing bare-metal and freertos firmware for arm cortex-m
+- 👀 looking for firmware / embedded internships for 2027
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+# 💻 tech stack
+![c](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![c++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=flat-square&logo=gnubash&logoColor=white) ![java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![javascript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![typescript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
+
+![arm](https://img.shields.io/badge/arm%20cortex--m-%230091BD.svg?style=flat-square&logo=arm&logoColor=white) ![stm32](https://img.shields.io/badge/stm32-%2303234B.svg?style=flat-square&logo=stmicroelectronics&logoColor=white) ![freertos](https://img.shields.io/badge/freertos-%2300A651.svg?style=flat-square) ![ros 2](https://img.shields.io/badge/ros%202-%2322314E.svg?style=flat-square&logo=ros&logoColor=white) ![linux](https://img.shields.io/badge/linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+![gdb](https://img.shields.io/badge/gdb-%23A42E2B.svg?style=flat-square) ![qemu](https://img.shields.io/badge/qemu-%23FF6600.svg?style=flat-square&logo=qemu&logoColor=white)
